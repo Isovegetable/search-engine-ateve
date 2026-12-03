@@ -1,0 +1,604 @@
+{
+  "tasks": [
+    {
+      "dataset": "apps",
+      "root": "coir/apps/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001-279bc28cd351fa67.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001-37cf369ef664f0a0.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001-832c77cf909fcbbc.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001-279bc28cd351fa67.parquet": {
+          "size": 2699458,
+          "sha256": "cd73319dc06f19760f4916053a8f5f70a88fd10eee725605a85a98085c177e6e"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001-37cf369ef664f0a0.parquet": {
+          "size": 6605815,
+          "sha256": "a8d440ac0ab1994ba195a0a6051c6a30ed57b25bb0f2d9d250bb341d8f0cfb09"
+        },
+        "raw/qrels/data/test-00000-of-00001-832c77cf909fcbbc.parquet": {
+          "size": 43744,
+          "sha256": "ad93131da8934a4bbcbc415180bcf23ec01d74b566f92d5cdc7eb9ca2e22db81"
+        }
+      },
+      "archive_manifest_sha256": "ab8a58bb0aae2f4524e02b9ae0f3b4455413c5e50e9b124de5b3c4847f158bab"
+    },
+    {
+      "dataset": "codetrans-dl",
+      "root": "coir/codetrans-dl/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001-11c5cf794bd42584.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001-9061ad8d3085f988.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001-77eb237675ca8fef.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001-11c5cf794bd42584.parquet": {
+          "size": 135332,
+          "sha256": "26d52d250fe40faa757d55ed460663f193abaeb06d32faded9fb4333a17d1f93"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001-9061ad8d3085f988.parquet": {
+          "size": 132419,
+          "sha256": "cad3faaaeae9e4e1653e36690cc32b13e2003ce14541b6052a85e0b25640f4f5"
+        },
+        "raw/qrels/data/test-00000-of-00001-77eb237675ca8fef.parquet": {
+          "size": 3537,
+          "sha256": "d3d43aa4ad05997cc5df13cf471d268cddb55d5f90cea4202e97b353a035ff0a"
+        }
+      },
+      "archive_manifest_sha256": "9d3e9537bb1a05df3adcbc40b6a5d47c84410696fe5b04eafc84572a5008c8e6"
+    },
+    {
+      "dataset": "codetrans-contest",
+      "root": "coir/codetrans-contest/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 684078,
+          "sha256": "60e48ed7bb4b86a97309c3a6b13515289014e0f8267bce391f6df4b5775b9921"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 410063,
+          "sha256": "6cfd581fa5491edeaa054605fae1ab664a52b25df9370d3615aef79631e48ef8"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 3945,
+          "sha256": "372a8583020b039a1ae95e34552ea0253ffcfa71bc1528656c9881882e096e46"
+        }
+      },
+      "archive_manifest_sha256": "94b439285dad9acd88210bb1ca10f2622573c698d1ee37e89aa34f9c6c0250cc"
+    },
+    {
+      "dataset": "cosqa",
+      "root": "coir/cosqa/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001-6ab5c5eda798a0f9.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001-4b7ee7cdfee8dc0e.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001-4d319a7d441371f8.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001-6ab5c5eda798a0f9.parquet": {
+          "size": 2781362,
+          "sha256": "9e7c0d7725e17ea020e8f9825b446c51f6e882476baf402f09a75759f26d37ce"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001-4b7ee7cdfee8dc0e.parquet": {
+          "size": 591628,
+          "sha256": "ad92a095fcd26efbca5e5a039551071ac29b785ae6e3bae3fcafe82e19c3f63c"
+        },
+        "raw/qrels/data/test-00000-of-00001-4d319a7d441371f8.parquet": {
+          "size": 6914,
+          "sha256": "497bd7831201080387383e6c0f35494dc0ba13e009d16e14034bec3ea8a60979"
+        }
+      },
+      "archive_manifest_sha256": "5475be79608fff862673889683a992982090b62ba0f27dc71389ef01397f616a"
+    },
+    {
+      "dataset": "stackoverflow-qa",
+      "root": "coir/stackoverflow-qa/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001-ef61facf6ba4147a.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001-e3a2039d4ae62dd1.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001-f525f2c32910493a.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001-ef61facf6ba4147a.parquet": {
+          "size": 13352056,
+          "sha256": "c7ac9d65a3c4b9a3312d3d8e490e5a03ac5cd1eaa45c9eae63beb186cb07858d"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001-e3a2039d4ae62dd1.parquet": {
+          "size": 14308181,
+          "sha256": "7c44fa093dd9e969c02f6312437667c4df86f4e82b047386f8558dd3ca2d8784"
+        },
+        "raw/qrels/data/test-00000-of-00001-f525f2c32910493a.parquet": {
+          "size": 23872,
+          "sha256": "82272fce0ee63d01c85f8a3e167bd7c78c7c573ed2fef4ba6277ff1271a5b83a"
+        }
+      },
+      "archive_manifest_sha256": "d52901b0e0ae30b456c6818a053a2d7519e0ea31c9810a7d475a0d1c7ac509f9"
+    },
+    {
+      "dataset": "synthetic-text2sql",
+      "root": "coir/synthetic-text2sql/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 19626611,
+          "sha256": "7f8feeec24a8b5f608cb4ac6a5b8014692cba466380fbd144407bc5d17bc41dd"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 19105777,
+          "sha256": "d8953ff791f33f5bf6dfaca8b2b24ca072acdf3729425902e889bee3c9660e8d"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 67462,
+          "sha256": "a07a949949b5df7c9c7faaa07247ca64db1726532a2815f7df9ee9c7284a3e5e"
+        }
+      },
+      "archive_manifest_sha256": "ddcd213a736e3d28b157bc8750332dbb23bbc38040808c7a4beb108ce1494995"
+    },
+    {
+      "dataset": "codefeedback-mt",
+      "root": "coir/codefeedback-mt/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001-d995e30a895e156e.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001-15d7a4467a573ef1.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001-5b7ed2d43708c995.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001-d995e30a895e156e.parquet": {
+          "size": 51283707,
+          "sha256": "5dc71081a65122c26f0eef0daf5e524f9063a9b6cede959786063082ce1769e2"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001-15d7a4467a573ef1.parquet": {
+          "size": 125311543,
+          "sha256": "36ba8aa84e2d5ae4f713a61e7edec443b936dc9e2d6540caa6ae6d4fa1a7456e"
+        },
+        "raw/qrels/data/test-00000-of-00001-5b7ed2d43708c995.parquet": {
+          "size": 154341,
+          "sha256": "80b9207bf91073c60ccc7c01d72486467a21f44c3b88a2100f61b1c93491ca86"
+        }
+      },
+      "archive_manifest_sha256": "eaa392d46453bf8d1eda1565592d25b008b59472fdc56f9375f8075b6263dbd4"
+    },
+    {
+      "dataset": "codefeedback-st",
+      "root": "coir/codefeedback-st/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001-7b566cd7959a7669.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001-55caf05ccc44940d.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001-bcdcc205a8e0ffa7.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001-7b566cd7959a7669.parquet": {
+          "size": 121498451,
+          "sha256": "4c7be9cf39a225adb58fcf8164dd8c968fa665319455d3e6511ee567b2bcd04e"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001-55caf05ccc44940d.parquet": {
+          "size": 59653006,
+          "sha256": "602dfde2d23513307cb08682b4dfbf3d94e039ad866ff5e5674d798ef6636788"
+        },
+        "raw/qrels/data/test-00000-of-00001-bcdcc205a8e0ffa7.parquet": {
+          "size": 488144,
+          "sha256": "0d38359aaf5d44aaf32ad612e2502292976fa7969a232c69d5a21eb88e080e5d"
+        }
+      },
+      "archive_manifest_sha256": "5327ca09aa104aef941e8b601413bfcefcf2675b63f34345a3ac6fa7f59ab081"
+    },
+    {
+      "dataset": "CodeSearchNet-go",
+      "root": "coir/codesearchnet-go/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 9956945,
+          "sha256": "7b9eceb59f133aba1b27735760886b00c461993a2cbf0ebdf519e6fa136e5834"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 34378576,
+          "sha256": "60b4f206f5f84f5ec307f514feae8f62a7516a94584769f75d7e836f7b0c604a"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 95437,
+          "sha256": "5e32e82c632e146d725e0b69563953d0a5d03191901e90a385edfeef241c6c73"
+        }
+      },
+      "archive_manifest_sha256": "acd8d312febf364cb17828637d4245e8502c9c85ab87d390bbe5a3580350adb2"
+    },
+    {
+      "dataset": "CodeSearchNet-java",
+      "root": "coir/codesearchnet-java/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 15234087,
+          "sha256": "abc501fdc1f034b691f1fc3cdba22047f1268be597ccdbe77700f1b062acacd3"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 44431907,
+          "sha256": "75af1dc8526fa43261643cf0f0991406fcec3ee0bc81ee977eed81edcb5cf5d4"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 126971,
+          "sha256": "099a15ab7cee05d716578787dad2e2c19ca9329d10cec68671ef6ac669eb4fa5"
+        }
+      },
+      "archive_manifest_sha256": "332992b46f0d22443cb2a2bae73c0703611c84a957149fe34e88b0a33285ec36"
+    },
+    {
+      "dataset": "CodeSearchNet-javascript",
+      "root": "coir/codesearchnet-javascript/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 6024499,
+          "sha256": "e149dd1e07ba4383b1bf3a75b8919343329182c408fb59e31738530508881277"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 18551106,
+          "sha256": "3aac75321de0199b204cf396f2dc835f79c4363a8e2dbd2f2f3f11cebcfa2b13"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 39644,
+          "sha256": "d736cb26df763d13aa8072b5d7d7b451d5d60210614d83b8b39c57479a398c49"
+        }
+      },
+      "archive_manifest_sha256": "ba103c1198cc869883ba64da54d1a091d486138a31fce90333d65f31baee8481"
+    },
+    {
+      "dataset": "CodeSearchNet-ruby",
+      "root": "coir/codesearchnet-ruby/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 3144098,
+          "sha256": "fb4d997f31c2f39d0cd1f0a98f9c7e730b9823e9878d647075bc356aea4a31d1"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 5834046,
+          "sha256": "d8d8784d6fbbd737ef12e6ce980eb5306589ee484327c64e835b5b76b451c475"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 16025,
+          "sha256": "de2498b46fa637a5a05197b31843c9dd4e1618377de95db65c7358c5be7be546"
+        }
+      },
+      "archive_manifest_sha256": "19552c33f9c3995d2a9731fdd0dd7ac8c7070342208d3434e77283bba996edfb"
+    },
+    {
+      "dataset": "CodeSearchNet-python",
+      "root": "coir/codesearchnet-python/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 33103044,
+          "sha256": "8b9db5c903216b4d293bfa75804c2747f97dcf44adad8cd4618509759552ae48"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 105273567,
+          "sha256": "b95adcc143979015e0919c196fb15e1c875ee32a5032ee78296a04a52f072f8f"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 173327,
+          "sha256": "da5dca4393a8b515deb4db9b3480de4421c18627af23b100e554c5c1c8c58d76"
+        }
+      },
+      "archive_manifest_sha256": "cf11455b50dd3ee3ef202544f641b25c4e1397468a7c645f921f202d6b79f9d7"
+    },
+    {
+      "dataset": "CodeSearchNet-php",
+      "root": "coir/codesearchnet-php/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 21441456,
+          "sha256": "e394e501ba8ee2094459df5529d165acd820d874e3cb71de32a5865242589a35"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 62676806,
+          "sha256": "0ffed0e7fd0e90722f7ffc90537555eca62c2190767a3d3137e20f99b69a4dcf"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 163577,
+          "sha256": "9b3b2b7887d19db3bf908d2f89390d722b7036b917f5eaf365c9be1ccdac8fb4"
+        }
+      },
+      "archive_manifest_sha256": "7aac4b35f75d9f76a97aa26753787b6d5e2c30d2afd59d7addb140a9b7c9a0aa"
+    },
+    {
+      "dataset": "CodeSearchNet-ccr-go",
+      "root": "coir/codesearchnet-ccr-go/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 18232443,
+          "sha256": "8490dc0229011911e3b7f06ea4b71465b6192d32105047b6061be2266156a3fd"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 22518511,
+          "sha256": "3e0137319f8493e7b64183f9570bffe4ed84d40c5a7916d76fa9ac3627ea039f"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 95153,
+          "sha256": "39ae3c2e7206fbeec8b6a75ec9902eb3829ac3472df60be57cd951f8c10feb6f"
+        }
+      },
+      "archive_manifest_sha256": "eaa24a80d4be8016c320395a194bd0056f43727d93be53d85e50fe848e6325e8"
+    },
+    {
+      "dataset": "CodeSearchNet-ccr-java",
+      "root": "coir/codesearchnet-ccr-java/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 23131713,
+          "sha256": "32da7f3e742359250c01eba413096ddb1151006ffc6a8f1e46fe065a2c4b6321"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 29677644,
+          "sha256": "dbae20fff2db3ad2453a5fa0ebf1e8269996b6f189e41305059114a73378457e"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 127198,
+          "sha256": "3818fc6b03ac6173b41501176ea7a835a33a019b9ebba9b2b258ed987a033ce0"
+        }
+      },
+      "archive_manifest_sha256": "e1f5aee2900ac6a6a5b291980719081a4fe0ac258b0feed2cdcb141cd9318778"
+    },
+    {
+      "dataset": "CodeSearchNet-ccr-javascript",
+      "root": "coir/codesearchnet-ccr-javascript/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 9148280,
+          "sha256": "7878286ab192fd1a49db80f8f7de80f87ab61f525d9477067b60eb9f6635f8ba"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 12144058,
+          "sha256": "ec47126473fdd5d46beaeb51b5735569d21da59549feecbf09f739a92d6bd7de"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 39606,
+          "sha256": "4ecbb045294e52f1dbb46af0f15cbe7d429a649d8e8bf0d62b4708c9fb5d7b52"
+        }
+      },
+      "archive_manifest_sha256": "f4693b5dd0ffea53f10362ba07bd9eda2ca6ee55576c6a16af455f7cc123d2b0"
+    },
+    {
+      "dataset": "CodeSearchNet-ccr-ruby",
+      "root": "coir/codesearchnet-ccr-ruby/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 3120619,
+          "sha256": "87ffd73a708664dbedbc21316ef03b9787ff97ce4c3b9c595ffb43fbb828d284"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 3948111,
+          "sha256": "0e98a4d606f6d08a783f87d085959c52118f526d99a76f2d2945cd36a650b34b"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 16014,
+          "sha256": "3aeebfff00f450c7f1e91a88dfbe05c8653f4af4be9c0340df986aa04678e645"
+        }
+      },
+      "archive_manifest_sha256": "1b54a8945e4c5f523967ca4f9d1ed206b001f83248edd281f54030214e7f6bba"
+    },
+    {
+      "dataset": "CodeSearchNet-ccr-python",
+      "root": "coir/codesearchnet-ccr-python/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 49645245,
+          "sha256": "9790723334cf87fc9c040d15987d894e39e01e993642daf32290ca71f000cfed"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 68811755,
+          "sha256": "257ed2cd26d9ddd1adbcc1722abf85370977c7ad55324822eebf2bb0392fafe1"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 172833,
+          "sha256": "87824366ba7bdd182c4aa9d6f649c771e9cde7c44f1a8d71f19a8b99bdc3d4c0"
+        }
+      },
+      "archive_manifest_sha256": "6f56e0a08090f84b2327f4fe710bdaeefbd393e1ba4980d7cbf9fd259f6fe3ac"
+    },
+    {
+      "dataset": "CodeSearchNet-ccr-php",
+      "root": "coir/codesearchnet-ccr-php/",
+      "layout": {
+        "corpus": [
+          "raw/queries-corpus/data/corpus-00000-of-00001.parquet"
+        ],
+        "queries": [
+          "raw/queries-corpus/data/queries-00000-of-00001.parquet"
+        ],
+        "qrels": [
+          "raw/qrels/data/test-00000-of-00001.parquet"
+        ]
+      },
+      "files": {
+        "raw/queries-corpus/data/corpus-00000-of-00001.parquet": {
+          "size": 32788224,
+          "sha256": "f60fc83a65445a478539d00b09d3dffb01f7efba027e6f3b469eae85e4d72ee8"
+        },
+        "raw/queries-corpus/data/queries-00000-of-00001.parquet": {
+          "size": 41855424,
+          "sha256": "35ff3bdfb805ed362cefd6e24fb4bbdda3a6714752e9fc1bd10ec1e542485541"
+        },
+        "raw/qrels/data/test-00000-of-00001.parquet": {
+          "size": 163385,
+          "sha256": "6e8e36712004bcea3ee534da3fdf3035daf6e27ab12ec3e4892d0e2fe1cb02f0"
+        }
+      },
+      "archive_manifest_sha256": "f63fc0ea95fe506db2450f52e30e4d4e93a27a021f627c6fd2074a1f17f6cb4c"
+    }
+  ]
+}

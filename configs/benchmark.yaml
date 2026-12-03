@@ -1,0 +1,72 @@
+# 10 个 Benchmark；评测协议按用户提供的清单记录。
+benchmarks:
+  - key: trec_dl
+    name: TREC DL19/20
+    category: direct_reranking
+    direction: 搜索相关性排序
+    metrics: [nDCG@10]
+    protocol: 固定候选文档，直接重排
+    priority: P0
+  - key: c_mteb_reranker
+    name: C-MTEB Reranker
+    category: direct_reranking
+    direction: 中文相关性排序
+    metrics: [official_task_metrics]
+    protocol: 使用官方 Query-Document 样本
+    priority: P0
+  - key: mteb_reranking
+    name: MTEB Reranking
+    category: direct_reranking
+    direction: 英文及多语言重排
+    metrics: [MAP, MRR]
+    protocol: 使用官方 Reranking 任务
+    priority: P0
+  - key: msmarco
+    name: MS MARCO
+    category: direct_reranking
+    direction: 网页段落排序
+    metrics: [MRR@10]
+    protocol: 固定候选段落，重新排序
+    priority: P0
+  - key: miracl_reranking
+    name: MIRACL Reranking
+    category: direct_reranking
+    direction: 多语言重排
+    metrics: [nDCG@10]
+    protocol: 固定候选文档，直接重排
+    priority: P0
+  - key: beir
+    name: BEIR
+    category: retrieval_to_reranking
+    direction: 通用跨领域检索
+    metrics: [nDCG@10]
+    protocol: 固定 BM25 / Dense Top 100 候选
+    priority: P0
+  - key: bright
+    name: BRIGHT
+    category: retrieval_to_reranking
+    direction: 复杂推理检索
+    metrics: [nDCG@10]
+    protocol: 固定初始召回结果
+    priority: P1
+  - key: followir
+    name: FollowIR
+    category: retrieval_to_reranking
+    direction: 检索指令遵循
+    metrics: [p-MRR]
+    protocol: 固定候选集合，保留指令
+    priority: P1
+  - key: rteb
+    name: RTEB
+    category: retrieval_to_reranking
+    direction: 专业领域检索
+    metrics: [nDCG@10]
+    protocol: 使用公开候选集合
+    priority: P1
+  - key: coir
+    name: CoIR
+    category: specialized_evaluation
+    direction: 代码检索
+    metrics: [nDCG@10]
+    protocol: 固定代码候选文档
+    priority: P2

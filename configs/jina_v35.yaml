@@ -1,0 +1,23 @@
+model:
+  name: jina-reranker-v3.5
+  repo_id: jinaai/jina-reranker-v3.5
+  local_path: models/jina-reranker-v3.5
+  trust_remote_code: true
+  device: cuda:0
+  dtype: float16  # runtime cast for Pascal P100; checkpoint files remain unchanged
+  attention_implementation: eager
+  fix_mistral_regex: true
+
+inference:
+  # These are runtime controls only; they do not alter weights or source data.
+  batch_size: 1
+  max_length: null  # Keep model default; do not silently truncate benchmark documents.
+  top_n: null
+  return_embeddings: false
+
+integrity:
+  require_complete_input: true
+  reject_missing_fields: true
+  preserve_input_order_and_ids: true
+  never_sample: true
+  never_drop_queries: true

@@ -1,0 +1,11 @@
+# Tested on Ubuntu 22.04 + NVIDIA Tesla P100 (sm_60)
+# Keep the CUDA-enabled PyTorch wheel from the cu118 index already installed.
+torch==2.5.1+cu118
+transformers==4.57.3
+tokenizers==0.22.2
+safetensors==0.8.0
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+beir==2.2.0

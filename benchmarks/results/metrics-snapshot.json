@@ -1,0 +1,465 @@
+{
+  "coir_completed_stages": [
+    {
+      "aggregate": {
+        "map": 0.8843978407213701,
+        "map@1000": 0.8843978407213701,
+        "mrr@10": 0.8833512892336421,
+        "ndcg@10": 0.9053089239367467,
+        "ndcg@5": 0.8962951243139444,
+        "precision@10": 0.09728506787330317,
+        "recall@10": 0.9728506787330317,
+        "recall@100": 0.9909502262443439
+      },
+      "counts": {
+        "candidates": 22100,
+        "corpus": 1008,
+        "judged_queries": 221,
+        "judgments": 221,
+        "queries": 221
+      },
+      "fixed_pool_sha256": "f70a79a6a24170782e7c5f6ed380ded97b01f081ed6417089c62b2a2af89d78b",
+      "stage": "retrieval",
+      "task": "codetrans-contest"
+    },
+    {
+      "aggregate": {
+        "map": 0.2859832451499118,
+        "map@1000": 0.2859832451499118,
+        "mrr@10": 0.27394620811287473,
+        "ndcg@10": 0.4090010763488328,
+        "ndcg@5": 0.2827210787793057,
+        "precision@10": 0.08611111111111111,
+        "recall@10": 0.8611111111111112,
+        "recall@100": 1.0
+      },
+      "counts": {
+        "candidates": 18000,
+        "corpus": 816,
+        "judged_queries": 180,
+        "judgments": 180,
+        "queries": 180
+      },
+      "fixed_pool_sha256": "17e103c09c6c65b85cdfe4430e21142b0718410f39af25ef38cec1fdcc39eaa5",
+      "stage": "retrieval",
+      "task": "codetrans-dl"
+    },
+    {
+      "aggregate": {
+        "map": 0.29392769296925236,
+        "map@1000": 0.29392769296925236,
+        "mrr@10": 0.27899285714285715,
+        "ndcg@10": 0.36961461138662466,
+        "ndcg@5": 0.30334511850117696,
+        "precision@10": 0.0666,
+        "recall@10": 0.666,
+        "recall@100": 0.966
+      },
+      "counts": {
+        "candidates": 50000,
+        "corpus": 20604,
+        "judged_queries": 500,
+        "judgments": 500,
+        "queries": 500
+      },
+      "fixed_pool_sha256": "81c50a42011920f3b5e439254bfc05ced0fa2a4e37d77574b8db9af6ef38eff0",
+      "stage": "retrieval",
+      "task": "cosqa"
+    },
+    {
+      "aggregate": {
+        "map": 0.7052642254777025,
+        "map@1000": 0.7052642254777025,
+        "mrr@10": 0.7045943170750896,
+        "ndcg@10": 0.7775000622393684,
+        "ndcg@5": 0.7722547729752905,
+        "precision@10": 0.09887198769441122,
+        "recall@10": 0.9887198769441121,
+        "recall@100": 0.9994872671338233
+      },
+      "counts": {
+        "candidates": 585100,
+        "corpus": 105851,
+        "judged_queries": 5851,
+        "judgments": 5851,
+        "queries": 5851
+      },
+      "fixed_pool_sha256": "bef8106f3a8ee3428e86f403f043e503ed12a8a6b86c7a30f3650819a2620752",
+      "stage": "retrieval",
+      "task": "synthetic-text2sql"
+    }
+  ],
+  "snapshot_utc": "2026-12-03T07:04:46.934191+00:00",
+  "trec_dl": [
+    {
+      "aggregate": {
+        "map": 0.481368312131526,
+        "mrr@10": 0.8691860465116279,
+        "ndcg@10": 0.7335320770777622
+      },
+      "counts": {
+        "candidates": 189877,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "bge_v2_m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "run": "official-v1",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.4764702875036942,
+        "mrr@10": 0.868217054263566,
+        "ndcg@10": 0.7333516883088761
+      },
+      "counts": {
+        "candidates": 189877,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "jina_v2",
+      "revision": "9cfeff2df7d40d1b78e75e5e9cebec92a99813c9",
+      "run": "official-v1",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.47026420269022823,
+        "mrr@10": 0.868217054263566,
+        "ndcg@10": 0.733764880740322
+      },
+      "counts": {
+        "candidates": 189877,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "mxbai_base_v2",
+      "revision": "3ea9d4dffa7d12a4f366be8e275c349de9fc9865",
+      "run": "official-v1",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.48190557700531605,
+        "mrr@10": 0.8856589147286822,
+        "ndcg@10": 0.7393997091805479
+      },
+      "counts": {
+        "candidates": 189877,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 200
+      },
+      "dtype": "float32",
+      "model": "mxbai_large_v2",
+      "revision": "ca7e1ee484c37c0ddd8d178a9a5c33cec575c5e6",
+      "run": "official-v1",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.44628275875604323,
+        "mrr@10": 0.8116279069767441,
+        "ndcg@10": 0.6950810575188449
+      },
+      "counts": {
+        "candidates": 189877,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "qwen3_06b",
+      "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "run": "official-v1",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.4872340341576323,
+        "mrr@10": 0.9282945736434108,
+        "ndcg@10": 0.7436540007469283
+      },
+      "counts": {
+        "candidates": 189877,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "qwen3_4b",
+      "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "run": "official-v1",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.5136215133843856,
+        "mrr@10": 0.8961640211640213,
+        "ndcg@10": 0.7560903408496584
+      },
+      "counts": {
+        "candidates": 190699,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "bge_v2_m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "run": "official-v1",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.5104928401840741,
+        "mrr@10": 0.8807098765432099,
+        "ndcg@10": 0.7527636426905876
+      },
+      "counts": {
+        "candidates": 190699,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "jina_v2",
+      "revision": "9cfeff2df7d40d1b78e75e5e9cebec92a99813c9",
+      "run": "official-v1",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.49102318095180564,
+        "mrr@10": 0.8570987654320987,
+        "ndcg@10": 0.7292904109931811
+      },
+      "counts": {
+        "candidates": 190699,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "mxbai_base_v2",
+      "revision": "3ea9d4dffa7d12a4f366be8e275c349de9fc9865",
+      "run": "official-v1",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.5223026921514052,
+        "mrr@10": 0.8519253380364491,
+        "ndcg@10": 0.7488129639799056
+      },
+      "counts": {
+        "candidates": 190699,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 200
+      },
+      "dtype": "float32",
+      "model": "mxbai_large_v2",
+      "revision": "ca7e1ee484c37c0ddd8d178a9a5c33cec575c5e6",
+      "run": "official-v1",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.4504750575291613,
+        "mrr@10": 0.794157848324515,
+        "ndcg@10": 0.6734659438418187
+      },
+      "counts": {
+        "candidates": 190699,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "qwen3_06b",
+      "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "run": "official-v1",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.5264026002243732,
+        "mrr@10": 0.8567901234567901,
+        "ndcg@10": 0.7530680746728735
+      },
+      "counts": {
+        "candidates": 190699,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 200
+      },
+      "dtype": "float16",
+      "model": "qwen3_4b",
+      "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "run": "official-v1",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.46646906837961044,
+        "mrr@10": 0.8662790697674418,
+        "ndcg@10": 0.7233584710280478
+      },
+      "counts": {
+        "candidates": 41042,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 43
+      },
+      "dtype": "float16",
+      "model": "jina_v3",
+      "revision": "d7d7e73b6ea138ced340b83865931b5dfb6c97aa",
+      "run": "official-v1-jina-v3-query-blocks",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.4907484458559561,
+        "mrr@10": 0.8472222222222222,
+        "ndcg@10": 0.7180471779547438
+      },
+      "counts": {
+        "candidates": 50024,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 54
+      },
+      "dtype": "float16",
+      "model": "jina_v3",
+      "revision": "d7d7e73b6ea138ced340b83865931b5dfb6c97aa",
+      "run": "official-v1-jina-v3-query-blocks",
+      "year": 2020
+    },
+    {
+      "aggregate": {
+        "map": 0.46606297566972776,
+        "mrr@10": 0.8457364341085272,
+        "ndcg@10": 0.7201315025338326
+      },
+      "counts": {
+        "candidates": 41042,
+        "judged_queries": 43,
+        "judgments": 9260,
+        "queries": 43
+      },
+      "dtype": "float16",
+      "model": "jina_v35",
+      "revision": "e8a93f33f0b22108f8c2364f8484ce3422552fbc",
+      "run": "official-v1-jina-v35-judged",
+      "year": 2019
+    },
+    {
+      "aggregate": {
+        "map": 0.4924894085200123,
+        "mrr@10": 0.8518518518518519,
+        "ndcg@10": 0.7334737580158512
+      },
+      "counts": {
+        "candidates": 50024,
+        "judged_queries": 54,
+        "judgments": 11386,
+        "queries": 54
+      },
+      "dtype": "float16",
+      "model": "jina_v35",
+      "revision": "e8a93f33f0b22108f8c2364f8484ce3422552fbc",
+      "run": "official-v1-jina-v35-judged",
+      "year": 2020
+    }
+  ],
+  "trec_output_index": [
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2019/bge_v2_m3.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1/bge_v2_m3/predictions.jsonl",
+      "size": 28901821
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2019/jina_v2.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1/jina_v2/predictions.jsonl",
+      "size": 30173593
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2019/mxbai_base_v2.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1/mxbai_base_v2/predictions.jsonl",
+      "size": 29280883
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2019/mxbai_large_v2.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1/mxbai_large_v2/predictions.jsonl",
+      "size": 31211810
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2019/qwen3_06b.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1/qwen3_06b/predictions.jsonl",
+      "size": 30721341
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2019/qwen3_4b.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1/qwen3_4b/predictions.jsonl",
+      "size": 30626995
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2020/bge_v2_m3.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1/bge_v2_m3/predictions.jsonl",
+      "size": 29028266
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2020/jina_v2.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1/jina_v2/predictions.jsonl",
+      "size": 30308715
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2020/mxbai_base_v2.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1/mxbai_base_v2/predictions.jsonl",
+      "size": 29417632
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2020/mxbai_large_v2.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1/mxbai_large_v2/predictions.jsonl",
+      "size": 31363674
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2020/qwen3_06b.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1/qwen3_06b/predictions.jsonl",
+      "size": 30858544
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1/2020/qwen3_4b.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1/qwen3_4b/predictions.jsonl",
+      "size": 30760990
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1-jina-v3-query-blocks/2019/jina_v3.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1-jina-v3-query-blocks/jina_v3/predictions.jsonl",
+      "size": 6556066
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1-jina-v3-query-blocks/2020/jina_v3.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1-jina-v3-query-blocks/jina_v3/predictions.jsonl",
+      "size": 7994933
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1-jina-v35-judged/2019/jina_v35.json",
+      "predictions": "outputs/predictions/trec_dl/2019/official-v1-jina-v35-judged/jina_v35/predictions.jsonl",
+      "size": 6594199
+    },
+    {
+      "metrics": "outputs/metrics/trec_dl/official-v1-jina-v35-judged/2020/jina_v35.json",
+      "predictions": "outputs/predictions/trec_dl/2020/official-v1-jina-v35-judged/jina_v35/predictions.jsonl",
+      "size": 8041114
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+years: [2019, 2020]
+data_dir: data/raw/trec_dl/2019-2020
+models_dir: models
+device: cuda:0
+models:
+  jina_v3:
+    batch_size: 1  # One complete query; official internal listwise grouping.
+    dtype: float16
+    max_length: 131072
+    max_query_length: 512
+    max_passage_length: 2048
+  jina_v2: {batch_size: 1, dtype: float16, max_length: 1024}
+  bge_v2_m3: {batch_size: 1, dtype: float16, max_length: 512}
+  mxbai_base_v2: {batch_size: 1, dtype: float16, max_length: 8192}
+  mxbai_large_v2: {batch_size: 1, dtype: float32, max_length: 8192}
+  qwen3_06b: {batch_size: 1, dtype: float16, max_length: 8192}
+  qwen3_4b: {batch_size: 1, dtype: float16, max_length: 8192}
+metrics: ["ndcg@10", "mrr@10", "map"]
+predictions_dir: outputs/predictions/trec_dl
+metrics_dir: outputs/metrics/trec_dl
+logs_dir: outputs/logs/trec_dl
+run_id: official-v1
+resume: true

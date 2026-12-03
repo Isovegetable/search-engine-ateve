@@ -1,0 +1,23 @@
+# Core benchmark and data processing
+numpy
+pandas
+scipy
+scikit-learn
+pyyaml
+tqdm
+rich
+matplotlib
+seaborn
+
+# Deep learning and reranker ecosystem
+torch
+transformers
+sentence-transformers
+datasets
+accelerate
+huggingface-hub
+safetensors
+
+# Development and testing
+pytest
+ipykernel

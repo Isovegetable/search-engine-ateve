@@ -1,0 +1,38 @@
+experiment:
+  name: reranker_7_models_10_benchmarks
+  model_count: 7
+  benchmark_count: 10
+  planned_model_benchmark_pairs: 70
+
+execution:
+  local_device: mps_or_cpu
+  remote_device: cuda
+  remote_gpu_count: 2
+  # 每个模型/数据集组合单独记录，不默认假设两个 GPU 自动并行。
+  run_pair_independently: true
+
+metrics:
+  primary_by_benchmark:
+    trec_dl: [nDCG@10]
+    c_mteb_reranker: [official_task_metrics]
+    mteb_reranking: [MAP, MRR]
+    msmarco: [MRR@10]
+    miracl_reranking: [nDCG@10]
+    beir: [nDCG@10]
+    bright: [nDCG@10]
+    followir: [p-MRR]
+    rteb: [nDCG@10]
+    coir: [nDCG@10]
+
+reporting:
+  record_latency: true
+  record_throughput: true
+  record_peak_gpu_memory: true
+  save_predictions: true
+  save_per_query_metrics: true
+  save_logs: true
+
+notes:
+  - 不同 Benchmark 的官方指标定义和数据切分必须以各自官方协议为准。
+  - Retrieval-to-Reranking 类 Benchmark 必须固定候选召回结果，避免把召回差异混入重排对比。
+  - 模型仓库 ID、版本、revision、精度和 batch size 在完成模型核验后再补充。

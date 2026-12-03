@@ -1,0 +1,11 @@
+# Install the P100 CUDA build from the PyTorch wheel index (or reuse the project's build).
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.5.1+cu118
+transformers==4.57.3
+tokenizers==0.22.2
+safetensors==0.8.0
+sentence-transformers==5.4.0
+einops==0.8.1
+PyYAML>=6,<7
+numpy==1.26.4
+pyarrow==25.0.1
