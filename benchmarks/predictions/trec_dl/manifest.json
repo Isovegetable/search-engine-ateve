@@ -1,0 +1,54 @@
+[
+  {
+    "file": "gpt-6.2-astra-dl19.tsv.gz",
+    "year": 2019,
+    "queries": 43,
+    "candidates": 41042,
+    "sha256": "719fcd1961d76e614e2a9f90a6033eb815d8f7108b6dccf0a3baa06344b2a865",
+    "bytes": 337708,
+    "metrics": {
+      "ndcg@10": 0.7336655950960385,
+      "mrr@10": 0.8875968992248061,
+      "map": 0.5007451474786145
+    }
+  },
+  {
+    "file": "qwen3-8b-dl19.tsv.gz",
+    "year": 2019,
+    "queries": 43,
+    "candidates": 41042,
+    "sha256": "19ee006610d68eb4318e7e227c310468b94b7f95b0e7d12a0b7f5e189c100817",
+    "bytes": 711091,
+    "metrics": {
+      "ndcg@10": 0.7239394261334806,
+      "mrr@10": 0.8488372093023255,
+      "map": 0.4826030205005392
+    }
+  },
+  {
+    "file": "gpt-6.2-astra-dl20.tsv.gz",
+    "year": 2020,
+    "queries": 54,
+    "candidates": 50024,
+    "sha256": "006e910930c9cf2cfdf61c7baca954c47385331279745ba7f32d56cabb0b26dc",
+    "bytes": 412317,
+    "metrics": {
+      "ndcg@10": 0.7799936154447799,
+      "mrr@10": 0.8950617283950618,
+      "map": 0.5668008237187597
+    }
+  },
+  {
+    "file": "qwen3-8b-dl20.tsv.gz",
+    "year": 2020,
+    "queries": 54,
+    "candidates": 50024,
+    "sha256": "7c5da13cdb1572e1200d4cd81a55e8668497c142c9dd2cdedb866f03db6cdfed",
+    "bytes": 861105,
+    "metrics": {
+      "ndcg@10": 0.7185229788407752,
+      "mrr@10": 0.8375,
+      "map": 0.5126790919314397
+    }
+  }
+]
