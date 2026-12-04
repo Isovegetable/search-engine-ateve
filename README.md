@@ -6,6 +6,8 @@
 
 [八模型两年完整指标](benchmarks/results/trec-dl19-20-eight-model-results.md) · [机器可读指标](benchmarks/results/metrics-snapshot.json) · [Jina v3.5 滑窗对照](benchmarks/results/jina-v35-dl19-p100-sliding-ab.md)
 
+新增结果：[GPT‑6.2 Astra（medium）](benchmarks/results/codex-pro-astra-v1-results.md) · [Qwen3‑8B（V100 FP16）](benchmarks/results/official-v1-qwen3-8b-v100-results.md)。两者使用相同的 43 道 DL19 和 54 道 DL20 官方有标注题，每题保留完整候选。
+
 六个首轮模型按每年 200 道题推理。Jina v3 和 v3.5 推理官方 Qrels 对应的 43 道 DL19 题和 54 道 DL20 题。每题均保留原始候选。nDCG@10、MRR@10 和 MAP 已与 NIST trec_eval 对照。
 
 将六个[官方 Passage Ranking 文件](https://microsoft.github.io/TREC-2020-Deep-Learning/#data)放到 `data/raw/trec_dl/2019-2020/`。评测入口按 [protocol.py](src/benchmark/trec_dl/protocol.py) 的 SHA-256 验证输入。从仓库根目录运行：
