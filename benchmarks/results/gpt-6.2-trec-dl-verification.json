@@ -1,0 +1,96 @@
+[
+  {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "medium",
+    "service_tier": "standard",
+    "run": "codex-pro-astra-v1",
+    "aggregate": {
+      "map": 0.5007451474786145,
+      "mrr@10": 0.8875968992248061,
+      "ndcg@10": 0.7336655950960385
+    },
+    "candidates": 41042,
+    "nist_max_absolute_difference": 0.000049982048767494014,
+    "queries": 43,
+    "year": 2019
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "medium",
+    "service_tier": "standard",
+    "run": "codex-pro-astra-v1",
+    "aggregate": {
+      "map": 0.5668008237187597,
+      "mrr@10": 0.8950617283950618,
+      "ndcg@10": 0.7799936154447799
+    },
+    "candidates": 50024,
+    "nist_max_absolute_difference": 0.00004959040334062692,
+    "queries": 54,
+    "year": 2020
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "max",
+    "service_tier": "standard",
+    "run": "codex-pro-astra-max-v1",
+    "aggregate": {
+      "map": 0.49977701573454203,
+      "mrr@10": 0.8953488372093024,
+      "ndcg@10": 0.7436422751114975
+    },
+    "candidates": 41042,
+    "inference_seconds": 22856.9401603351,
+    "nist_max_absolute_difference": 0.00004925989508619555,
+    "queries": 43,
+    "year": 2019
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "max",
+    "service_tier": "standard",
+    "run": "codex-pro-astra-max-v1",
+    "aggregate": {
+      "map": 0.5620375478040612,
+      "mrr@10": 0.8765432098765432,
+      "ndcg@10": 0.7792877857394225
+    },
+    "candidates": 50024,
+    "inference_seconds": 26353.7584638751,
+    "nist_max_absolute_difference": 0.00004959392262882112,
+    "queries": 54,
+    "year": 2020
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "max",
+    "service_tier": "standard",
+    "run": "codex-pro-sol-max-v1",
+    "aggregate": {
+      "map": 0.49438310894410364,
+      "mrr@10": 0.8748615725359912,
+      "ndcg@10": 0.7328654950632069
+    },
+    "candidates": 41042,
+    "inference_seconds": 15809.603831584041,
+    "nist_max_absolute_difference": 0.00004955828485239677,
+    "queries": 43,
+    "year": 2019
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "max",
+    "service_tier": "standard",
+    "run": "codex-pro-sol-max-v1",
+    "aggregate": {
+      "map": 0.5578466625600745,
+      "mrr@10": 0.8796296296296297,
+      "ndcg@10": 0.7767949481718145
+    },
+    "candidates": 50024,
+    "inference_seconds": 18846.658359711117,
+    "nist_max_absolute_difference": 0.00004905139062205688,
+    "queries": 54,
+    "year": 2020
+  }
+]

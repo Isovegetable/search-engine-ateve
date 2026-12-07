@@ -8,7 +8,7 @@
 
 新增结果：[GPT‑6.2 Astra（medium）](benchmarks/results/codex-pro-astra-v1-results.md) · [Qwen3‑8B（V100 FP16）](benchmarks/results/official-v1-qwen3-8b-v100-results.md)。两者使用相同的 43 道 DL19 和 54 道 DL20 官方有标注题，每题保留完整候选。
 
-[下载 GPT‑6.2 Astra 和 Qwen3‑8B 的逐题预测](benchmarks/predictions/trec_dl/README.md)。
+[GPT‑6.2 Astra Medium、Astra Max 与 Sol Max 对比](benchmarks/results/gpt-6.2-trec-dl-comparison.md) · [下载 GPT‑6.2 系列和 Qwen3‑8B 的逐题预测](benchmarks/predictions/trec_dl/README.md)。
 
 六个首轮模型按每年 200 道题推理。Jina v3 和 v3.5 推理官方 Qrels 对应的 43 道 DL19 题和 54 道 DL20 题。每题均保留原始候选。nDCG@10、MRR@10 和 MAP 已与 NIST trec_eval 对照。
 
