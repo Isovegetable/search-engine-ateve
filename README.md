@@ -33,6 +33,10 @@ CUDA_VISIBLE_DEVICES="$EMBED_GPU_UUID" PYTHONPATH=. python scripts/benchmark/run
 CUDA_VISIBLE_DEVICES="$RERANK_GPU_UUID" PYTHONPATH=. python scripts/benchmark/run_coir_jina.py --physical 1 --stage rerank --state outputs/logs/coir/coir-jina-code-v35-v1/pipeline-v1 --catalog benchmarks/manifests/coir-jina-code-v1-raw.json --dataset cosqa
 ```
 
+## Ateve 自建测试集
+
+[Mac GPU 九模型评测报告](benchmarks/results/ateve-local-nine-mps-v1.md) · [逐题预测和机器可读指标](benchmarks/predictions/ateve/local-nine-mps-v1/README.md)。九个模型均覆盖 638 道题和 6,173 条有标注候选。
+
 ## 测试与数据
 
 从根目录运行 `PYTHONPATH=. python -m pytest -q`。P100 依赖见 `requirements-p100.txt` 和 `requirements-models.txt`。此仓库包含结果与校验清单，原始数据、模型权重和逐候选预测由各自的数据存储保存。
