@@ -35,6 +35,8 @@ CUDA_VISIBLE_DEVICES="$RERANK_GPU_UUID" PYTHONPATH=. python scripts/benchmark/ru
 
 ## Ateve 自建测试集
 
+[Qwen4‑35B‑A3B FP8 四卡 A10 结果](benchmarks/results/qwen4-fp8-a10-results.md) · [自建集及 TREC DL19/20 逐题预测](benchmarks/predictions/qwen4-fp8-a10/README.md)。
+
 [Mac GPU 九模型评测报告](benchmarks/results/ateve-local-nine-mps-v1.md) · [逐题预测和机器可读指标](benchmarks/predictions/ateve/local-nine-mps-v1/README.md)。九个模型均覆盖 638 道题和 6,173 条有标注候选。
 
 ## 测试与数据

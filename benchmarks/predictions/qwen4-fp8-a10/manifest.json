@@ -1,0 +1,79 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "revision": "aeea6b313e3ce2b4df043194bcb0aa3a5a25ec9c",
+  "hardware": "4 × NVIDIA A10",
+  "tensor_parallel": 4,
+  "weight_format": "Official FP8, BF16 activations and KV cache",
+  "listwise_reasoning_effort": "off",
+  "artifacts": [
+    {
+      "file": "ateve-listwise.tsv.gz",
+      "rows": 6173,
+      "bytes": 292945,
+      "sha256": "050bc08ddc03595aee2ee3cbeb072a6759ddb9e7595291c60071e3574441726c",
+      "benchmark": "Ateve",
+      "method": "listwise",
+      "queries": 638,
+      "input_candidates": 6173,
+      "ndcg_at_10": 0.8671266894050581,
+      "original_ndcg_at_10": 0.6619681575934181,
+      "wall_with_model_load_seconds": 881.63
+    },
+    {
+      "file": "trec-dl19-pointwise.tsv.gz",
+      "rows": 41042,
+      "bytes": 605108,
+      "sha256": "d29be98b66baa4b77d6b9a0ad2a99d5fb10d51c298a875c65d3ebc20fe711ed0",
+      "benchmark": "TREC DL19",
+      "method": "pointwise",
+      "queries": 43,
+      "input_candidates": 41042,
+      "ndcg_at_10": 0.6444479083242588,
+      "inference_seconds": 762.486408249998,
+      "max_absolute_difference_vs_nist": 4.973058563162436e-05,
+      "mrr_at_10": 0.8114617940199337,
+      "map": 0.4285277692811
+    },
+    {
+      "file": "trec-dl19-listwise-top10.tsv.gz",
+      "rows": 425,
+      "bytes": 3492,
+      "sha256": "c45631876e05ffb391e8766da2d142045f4ecc33cbe98347d25e9b242b49147b",
+      "benchmark": "TREC DL19",
+      "method": "listwise-top10",
+      "queries": 43,
+      "input_candidates": 41042,
+      "ndcg_at_10": 0.7123134165830903,
+      "inference_seconds": 740.5424731579951,
+      "max_absolute_difference_vs_nist": 4.6292333027220245e-05
+    },
+    {
+      "file": "trec-dl20-pointwise.tsv.gz",
+      "rows": 50024,
+      "bytes": 739143,
+      "sha256": "71191d1b1c59a7bdc9611dc99bb1834f3b04d4ad2980efe19b22b41f4e135a95",
+      "benchmark": "TREC DL20",
+      "method": "pointwise",
+      "queries": 54,
+      "input_candidates": 50024,
+      "ndcg_at_10": 0.6585193910434034,
+      "inference_seconds": 935.8015410630032,
+      "max_absolute_difference_vs_nist": 4.961803166490808e-05,
+      "mrr_at_10": 0.8179012345679012,
+      "map": 0.46451928599079617
+    },
+    {
+      "file": "trec-dl20-listwise-top10.tsv.gz",
+      "rows": 540,
+      "bytes": 4221,
+      "sha256": "b5dabaf8b703753876739db89828fe8d0b04f0bf0f71f95472a989f776bf67cb",
+      "benchmark": "TREC DL20",
+      "method": "listwise-top10",
+      "queries": 54,
+      "input_candidates": 50024,
+      "ndcg_at_10": 0.7342424479660928,
+      "inference_seconds": 941.4435262969964,
+      "max_absolute_difference_vs_nist": 4.956369123143567e-05
+    }
+  ]
+}
