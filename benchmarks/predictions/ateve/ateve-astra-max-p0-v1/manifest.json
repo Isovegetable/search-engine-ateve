@@ -1,0 +1,24 @@
+{
+  "source_archive_sha256": "9dc10aec3378e4a48e64c2ddd872145a037a13d0aa41ced88c2743fbee97ba43",
+  "model": "GPT-6.2 Astra Max (P0)",
+  "file": "gpt-6.2-astra-max-p0.tsv.gz",
+  "sha256": "21bb64a364536840471eb84afe5e28b207b7706cdd9abc90301657c0757381bb",
+  "bytes": 292965,
+  "prediction_rows": 6173,
+  "metrics": {
+    "judged_candidates": 6173,
+    "model": "gpt-6.2-astra",
+    "ndcg@10": 0.8965921222689462,
+    "original_ndcg@10": 0.6619681575934181,
+    "prompt": "P0",
+    "prompt_sha256": "372b168f0585f794d030243ed85fe7590bf32827bd89fb6afa714b22a61f5324",
+    "queries": 638,
+    "query_p50_seconds": 32.43905091652414,
+    "reasoning_effort": "max",
+    "request_seconds_sum": 22785.28576007858,
+    "scored_queries": 638,
+    "service_tier": "default",
+    "source_sha256": "9dc10aec3378e4a48e64c2ddd872145a037a13d0aa41ced88c2743fbee97ba43",
+    "tools_disabled": true
+  }
+}
