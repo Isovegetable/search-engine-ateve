@@ -1,0 +1,77 @@
+{
+  "benchmark": "MKQA",
+  "status": "partial",
+  "metric": "QA Recall@20",
+  "unit": "fraction",
+  "retriever": {
+    "model": "jinaai/jina-embeddings-v5-text-small",
+    "revision": "dd76d535f5447ca3897a9c893fb1e612ead98192",
+    "top_k": 100
+  },
+  "candidate_pool": {
+    "languages": 26,
+    "queries": 172094,
+    "query_document_pairs": 17209400
+  },
+  "runs": [
+    {
+      "model": "Qwen/Qwen3-Reranker-8B",
+      "revision": "77d193c791ed757ca307ee72715aa132723da912",
+      "run_id": "jina-v5-qwen8b-a10-v1",
+      "hardware": "4 × NVIDIA A10",
+      "precision": "FP16",
+      "snapshot_cst": "2026-12-09T14:04:03+08:00",
+      "queries_checkpointed": 32540,
+      "complete_languages": 4,
+      "verified_languages": [
+        {
+          "language": "ar",
+          "queries": 6619,
+          "candidates": 661900,
+          "retrieval_qa_recall_at_20": 0.6665659465176008,
+          "rerank_qa_recall_at_20": 0.7014654781689077
+        },
+        {
+          "language": "da",
+          "queries": 6619,
+          "candidates": 661900,
+          "retrieval_qa_recall_at_20": 0.7189907841063605,
+          "rerank_qa_recall_at_20": 0.74286145943496
+        },
+        {
+          "language": "de",
+          "queries": 6619,
+          "candidates": 661900,
+          "retrieval_qa_recall_at_20": 0.7197461852243542,
+          "rerank_qa_recall_at_20": 0.7371204109382082
+        },
+        {
+          "language": "en",
+          "queries": 6619,
+          "candidates": 661900,
+          "retrieval_qa_recall_at_20": 0.746185224354132,
+          "rerank_qa_recall_at_20": 0.7605378455960115
+        }
+      ]
+    },
+    {
+      "model": "jinaai/jina-reranker-v3.5",
+      "revision": "e8a93f33f0b22108f8c2364f8484ce3422552fbc",
+      "run_id": "jina-v5-jina-v35-v100-v1",
+      "hardware": "4 × Tesla V100",
+      "precision": "FP16",
+      "snapshot_cst": "2026-12-09T14:04:04+08:00",
+      "queries_checkpointed": 24987,
+      "complete_languages": 1,
+      "verified_languages": [
+        {
+          "language": "en",
+          "queries": 6619,
+          "candidates": 661900,
+          "retrieval_qa_recall_at_20": 0.746185224354132,
+          "rerank_qa_recall_at_20": 0.7582716422420305
+        }
+      ]
+    }
+  ]
+}
