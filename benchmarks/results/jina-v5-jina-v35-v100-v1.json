@@ -1,0 +1,196 @@
+{
+  "languages": [
+    {
+      "language": "ar",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6665659465176008,
+      "rerank_qa_recall_at_20": 0.6848466535730473
+    },
+    {
+      "language": "da",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7189907841063605,
+      "rerank_qa_recall_at_20": 0.7285088381930805
+    },
+    {
+      "language": "de",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7197461852243542,
+      "rerank_qa_recall_at_20": 0.7347031273606285
+    },
+    {
+      "language": "en",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.746185224354132,
+      "rerank_qa_recall_at_20": 0.7582716422420305
+    },
+    {
+      "language": "es",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7247318326031122,
+      "rerank_qa_recall_at_20": 0.7392355340685904
+    },
+    {
+      "language": "fi",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6561414110892884,
+      "rerank_qa_recall_at_20": 0.6727602356851489
+    },
+    {
+      "language": "fr",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7203505061187491,
+      "rerank_qa_recall_at_20": 0.7365160900438132
+    },
+    {
+      "language": "he",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6292491312887143,
+      "rerank_qa_recall_at_20": 0.6508536032633329
+    },
+    {
+      "language": "hu",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6425441909654026,
+      "rerank_qa_recall_at_20": 0.6590119353376643
+    },
+    {
+      "language": "it",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7198972654479528,
+      "rerank_qa_recall_at_20": 0.7334944855718386
+    },
+    {
+      "language": "ja",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7164224203051821,
+      "rerank_qa_recall_at_20": 0.7280555975222843
+    },
+    {
+      "language": "km",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.4447801782746639,
+      "rerank_qa_recall_at_20": 0.4425139749206829
+    },
+    {
+      "language": "ko",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6726091554615501,
+      "rerank_qa_recall_at_20": 0.690587702069799
+    },
+    {
+      "language": "ms",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.720954827013144,
+      "rerank_qa_recall_at_20": 0.7325880042302463
+    },
+    {
+      "language": "nl",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7300196404290679,
+      "rerank_qa_recall_at_20": 0.741199576975374
+    },
+    {
+      "language": "no",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7087173289016467,
+      "rerank_qa_recall_at_20": 0.7233721105907237
+    },
+    {
+      "language": "pl",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7085662486780481,
+      "rerank_qa_recall_at_20": 0.7218613083547364
+    },
+    {
+      "language": "pt",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7195951050007554,
+      "rerank_qa_recall_at_20": 0.736667170267412
+    },
+    {
+      "language": "ru",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7152137785163922,
+      "rerank_qa_recall_at_20": 0.7325880042302463
+    },
+    {
+      "language": "sv",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7165735005287808,
+      "rerank_qa_recall_at_20": 0.7251850732739085
+    },
+    {
+      "language": "th",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7167245807523795,
+      "rerank_qa_recall_at_20": 0.7134008158332075
+    },
+    {
+      "language": "tr",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6878682580450219,
+      "rerank_qa_recall_at_20": 0.702976280404895
+    },
+    {
+      "language": "vi",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7146094576219972,
+      "rerank_qa_recall_at_20": 0.7307750415470615
+    },
+    {
+      "language": "zh_cn",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7135518960568061,
+      "rerank_qa_recall_at_20": 0.7289620788638768
+    },
+    {
+      "language": "zh_hk",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6979906330261368,
+      "rerank_qa_recall_at_20": 0.7140051367276024
+    },
+    {
+      "language": "zh_tw",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6958755098957546,
+      "rerank_qa_recall_at_20": 0.7156670191871884
+    }
+  ],
+  "queries": 172094,
+  "candidates": 17209400,
+  "reranker": "jinaai/jina-reranker-v3.5",
+  "reranker_revision": "e8a93f33f0b22108f8c2364f8484ce3422552fbc",
+  "precision": "float16",
+  "gpu": "Tesla V100",
+  "retriever_revision": "dd76d535f5447ca3897a9c893fb1e612ead98192",
+  "candidate_source": "jina-v5-qwen8b-a10-v1",
+  "retrieval_qa_recall_at_20": 0.693249038316269,
+  "rerank_qa_recall_at_20": 0.7068695015514777
+}

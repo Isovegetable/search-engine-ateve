@@ -1,0 +1,73 @@
+{
+  "snapshot_utc": "2026-12-10T01:59:34.599172+00:00",
+  "status": "partial",
+  "run_id": "jina-v5-qwen8b-a10-v1",
+  "reranker": "Qwen/Qwen3-Reranker-8B",
+  "reranker_revision": "77d193c791ed757ca307ee72715aa132723da912",
+  "retriever": "jinaai/jina-embeddings-v5-text-small",
+  "retriever_revision": "dd76d535f5447ca3897a9c893fb1e612ead98192",
+  "precision": "float16",
+  "gpu": "4 × NVIDIA A10",
+  "queries_saved": 71032,
+  "queries_expected": 172094,
+  "completed_languages": 8,
+  "languages_expected": 26,
+  "languages": [
+    {
+      "language": "ar",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6665659465176008,
+      "rerank_qa_recall_at_20": 0.7014654781689077
+    },
+    {
+      "language": "da",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7189907841063605,
+      "rerank_qa_recall_at_20": 0.74286145943496
+    },
+    {
+      "language": "de",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7197461852243542,
+      "rerank_qa_recall_at_20": 0.7371204109382082
+    },
+    {
+      "language": "en",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.746185224354132,
+      "rerank_qa_recall_at_20": 0.7605378455960115
+    },
+    {
+      "language": "es",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7247318326031122,
+      "rerank_qa_recall_at_20": 0.7466384650249283
+    },
+    {
+      "language": "fi",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6561414110892884,
+      "rerank_qa_recall_at_20": 0.6975373923553407
+    },
+    {
+      "language": "fr",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7203505061187491,
+      "rerank_qa_recall_at_20": 0.7418038978697689
+    },
+    {
+      "language": "he",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6292491312887143,
+      "rerank_qa_recall_at_20": 0.6756307599335247
+    }
+  ]
+}
