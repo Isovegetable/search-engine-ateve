@@ -1,0 +1,117 @@
+{
+  "run_id": "jina-v5-qwen8b-a10-v1",
+  "status": "paused",
+  "paused_at_utc": "2026-12-10T02:10:21Z",
+  "queries_saved": 71368,
+  "queries_total": 172094,
+  "expected_languages": 26,
+  "completed_languages": [
+    {
+      "language": "ar",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6665659465176008,
+      "rerank_qa_recall_at_20": 0.7014654781689077
+    },
+    {
+      "language": "da",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7189907841063605,
+      "rerank_qa_recall_at_20": 0.74286145943496
+    },
+    {
+      "language": "de",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7197461852243542,
+      "rerank_qa_recall_at_20": 0.7371204109382082
+    },
+    {
+      "language": "en",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.746185224354132,
+      "rerank_qa_recall_at_20": 0.7605378455960115
+    },
+    {
+      "language": "es",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7247318326031122,
+      "rerank_qa_recall_at_20": 0.7466384650249283
+    },
+    {
+      "language": "fi",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6561414110892884,
+      "rerank_qa_recall_at_20": 0.6975373923553407
+    },
+    {
+      "language": "fr",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.7203505061187491,
+      "rerank_qa_recall_at_20": 0.7418038978697689
+    },
+    {
+      "language": "he",
+      "queries": 6619,
+      "candidates": 661900,
+      "retrieval_qa_recall_at_20": 0.6292491312887143,
+      "rerank_qa_recall_at_20": 0.6756307599335247
+    }
+  ],
+  "delta_predictions": {
+    "file": "mkqa-qwen3-8b-a10-2026-12-10-pause-delta.tar.gz",
+    "sha256": "136f08fe165678bb79e860a88cb66a8e236bcd16d69b3f4c205e62585fe8748e",
+    "rows": 336,
+    "ranges": {
+      "hu": [
+        4848,
+        4928
+      ],
+      "it": [
+        4960,
+        5056
+      ],
+      "ja": [
+        4272,
+        4352
+      ],
+      "km": [
+        4000,
+        4080
+      ]
+    }
+  },
+  "active_language_checkpoints": {
+    "hu": {
+      "queries_saved": 4928,
+      "queries_total": 6619
+    },
+    "it": {
+      "queries_saved": 5056,
+      "queries_total": 6619
+    },
+    "ja": {
+      "queries_saved": 4352,
+      "queries_total": 6619
+    },
+    "km": {
+      "queries_saved": 4080,
+      "queries_total": 6619
+    }
+  },
+  "reranker": "Qwen/Qwen3-Reranker-8B",
+  "reranker_revision": "77d193c791ed757ca307ee72715aa132723da912",
+  "retriever": "jinaai/jina-embeddings-v5-text-small",
+  "retriever_revision": "dd76d535f5447ca3897a9c893fb1e612ead98192",
+  "source_sha256": {
+    "MKQA_test-data.zip": "65a68c35a287369b3645a3420994e31fe4505d6b91199dfd6b80fd87b88bf9a7",
+    "nq.zip": "2553bf7bfbab47b1436ca00a34bce57320e18e611fd00999a2a3a1b4714be752",
+    "corpus-offsets.npy": "4c5d3bfb26150a14b8c310165ccde0b5d68392099cb451b65cee241ced9c82b6",
+    "document-ids.jsonl.gz": "936108547caae5d2b19a41af7c2978e3b44356c7c927515adc1bbe70d933020d"
+  }
+}
