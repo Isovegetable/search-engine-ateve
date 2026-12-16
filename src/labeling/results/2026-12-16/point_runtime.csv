@@ -1,0 +1,4 @@
+model,inputs,first_valid,valid,rated,review,abstain,invalid,correct,accuracy_pct,seconds,rated_per_second,calls,input_tokens,output_tokens
+Qwen3-8B,1000,886,953,953,70,0,47,207,21.72,907.54,1.05,1169,13413640,441109
+Qwen3.5-9B,1000,386,555,555,1,0,445,70,12.61,1935.23,0.287,2103,24059852,881526
+Qwen3.6-27B,1000,863,951,951,0,0,49,133,13.99,2091.33,0.455,1190,13556377,504610
