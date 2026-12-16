@@ -16,10 +16,10 @@ from ...rerankers.registry import create_reranker, model_specs
 from ..common.logger import run_logger
 from ..common.result_writer import run_lock, write_json
 from ..trec_dl.data_loader import Dataset, load_dataset
-from ..trec_dl.runner import ModelYear, jina_v3_memory_guard, score_query
+from ..trec_dl.runner import ModelYear, score_query
 from . import jina_attention
 from .data import sha256_file, verify_sources
-from .runner import _verify_model
+from ..common.device import jina_v3_memory_guard, verify_model
 from .scheduler import cards
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -58,7 +58,7 @@ def _load(adapter, uuid):
     if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
         raise RuntimeError("CUDA was lost before loading Jina v3")
     adapter.load()
-    _verify_model(adapter, MODEL, uuid)
+    verify_model(adapter, MODEL, uuid)
 
 
 def _parity(adapter, datasets, logger):

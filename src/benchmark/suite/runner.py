@@ -4,27 +4,21 @@ from hashlib import sha256
 from importlib.metadata import version
 import json
 import logging
-from math import isfinite
-import os
 from pathlib import Path
 import re
 from shutil import disk_usage
-import subprocess
 from time import perf_counter
 
 import torch
 
 from ...rerankers.registry import create_reranker, model_specs
-from ..common.result_writer import atomic_output, write_json
-from ..trec_dl.protocol import ranking_key
-from ..trec_dl.runner import jina_v3_memory_guard
+from ..common.result_writer import write_json
+from ..common.device import DEVICE, jina_v3_memory_guard, verify_model
 from . import jina_attention
 from .data import Dataset, load_dataset, sha256_file
-from .input_preflight import check_inputs, query_text
-from .metrics import evaluate
+from .input_preflight import check_inputs
+from .scoring import checkpoint_path, finalize_results, rank_query, read_checkpoint
 
-MIB = 1024**2
-DEVICE = torch.device("cuda:0")
 MODELS = ("jina_v3", "jina_v2", "bge_v2_m3", "mxbai_base_v2",
           "mxbai_large_v2", "qwen3_06b", "qwen3_4b")
 RESULT_VERSION = 1
@@ -99,92 +93,6 @@ def _jina_backend(root: Path, metadata: dict) -> int | None:
     return rows
 
 
-def _verify_model(adapter, model_name: str, expected_uuid: str) -> None:
-    model = adapter.model.model if model_name.startswith("mxbai_") else adapter.model
-    parameters = model.parameters()
-    actual = next(parameters)
-    if actual.device != DEVICE:
-        raise RuntimeError(f"Model parameters are on {actual.device}, expected {DEVICE}")
-    for parameter in model.parameters():
-        if parameter.device != DEVICE or (parameter.is_floating_point() and parameter.dtype != adapter.dtype):
-            raise RuntimeError(f"Model uses unexpected parameter device or precision: {parameter.device}, {parameter.dtype}")
-    processes = subprocess.check_output([
-        "nvidia-smi", "--query-compute-apps=pid,gpu_uuid", "--format=csv,noheader,nounits",
-    ], text=True, timeout=10)
-    devices = {uuid.strip() for line in processes.splitlines()
-               if len(cells := line.split(",")) == 2
-               for pid, uuid in [cells] if pid.strip() == str(os.getpid())}
-    if devices != {expected_uuid}:
-        raise RuntimeError(f"Cannot verify model process on physical GPU {expected_uuid}: {devices}")
-
-
-def _rank(adapter, query, corpus) -> list[dict]:
-    result = adapter.rerank(query_text(query), [corpus[pid] for pid in query.candidates])
-    indexes = [row["index"] for row in result]
-    if any(type(i) is not int for i in indexes) or sorted(indexes) != list(range(len(query.candidates))):
-        raise ValueError("Adapter returned an invalid or incomplete candidate permutation")
-    if not all(isfinite(row["relevance_score"]) for row in result):
-        raise ValueError("Adapter returned a nonfinite score")
-    result = sorted(result, key=lambda row: ranking_key(row["relevance_score"], row["index"] + 1))
-    return [{
-        "pid": query.candidates[row["index"]], "original_rank": row["index"] + 1,
-        "reranked_rank": rank, "relevance_score": float(row["relevance_score"]),
-    } for rank, row in enumerate(result, 1)]
-
-
-def _checkpoint(directory: Path, qid: str) -> Path:
-    return directory / "queries" / f"{sha256(qid.encode()).hexdigest()}.json"
-
-
-def _read(directory: Path, qid: str, query) -> dict:
-    checkpoint = json.loads(_checkpoint(directory, qid).read_text())
-    rows = checkpoint["rows"]
-    if checkpoint["qid"] != qid or len(rows) != len(query.candidates):
-        raise ValueError(f"Invalid checkpoint length or QID for {qid}")
-    expected = dict(zip(query.candidates, range(1, len(query.candidates) + 1), strict=True))
-    previous = (-float("inf"), 0)
-    for rank, row in enumerate(rows, 1):
-        score = row["relevance_score"]
-        if (not isfinite(score) or row["reranked_rank"] != rank
-                or expected.pop(row["pid"], None) != row["original_rank"]):
-            raise ValueError(f"Invalid checkpoint prediction for {qid}/{row['pid']}")
-        key = ranking_key(score, row["original_rank"])
-        if key < previous:
-            raise ValueError(f"Invalid checkpoint ranking order for {qid}")
-        previous = key
-    return checkpoint
-
-
-def _finalize(data: Dataset, task: dict, metadata: dict, directory: Path, metrics_path: Path) -> dict:
-    ranks, timings, peaks, reserved, gpu_ids = {}, [], [], [], set()
-    fields = {key: metadata[key] for key in
-              ("benchmark", "dataset", "split", "model_name", "model_revision")}
-    with atomic_output(directory / "predictions.jsonl", accept_identical=True) as stream:
-        for qid, query in data.queries.items():
-            checkpoint = _read(directory, qid, query)
-            rows = checkpoint["rows"]
-            ranks[qid] = [(row["pid"], row["relevance_score"]) for row in rows]
-            timings.append(checkpoint["seconds"])
-            peaks.append(checkpoint["peak"])
-            reserved.append(checkpoint["reserved"])
-            gpu_ids.add(checkpoint["gpu_index"])
-            for row in rows:
-                stream.write(json.dumps({**fields, "qid": qid, **row},
-                                        ensure_ascii=False, allow_nan=False) + "\n")
-        metrics = evaluate(data, ranks, task)
-    total = sum(timings)
-    result = {**metadata, **metrics, "counts": data.counts(), "precision": metadata["dtype"],
-              "gpu_name": "Tesla P100-SXM2-16GB", "gpu_indexes": sorted(gpu_ids),
-              "inference_seconds": total, "mean_query_seconds": total / len(timings),
-              "query_throughput": len(timings) / total,
-              "candidate_throughput": data.counts()["candidates"] / total,
-              "peak_allocated_mib": max(peaks) / MIB, "peak_reserved_mib": max(reserved) / MIB,
-              "failed_queries": 0, "excluded_qids": data.excluded_qids,
-              "predictions_sha256": sha256_file(directory / "predictions.jsonl")}
-    write_json(metrics_path, result, accept_identical=True)
-    return result
-
-
 def run_job(root: Path, task, model, physical: int, uuid: str, round_id: str,
             log: logging.Logger) -> bool:
     spec = model_specs()[model]
@@ -198,8 +106,8 @@ def run_job(root: Path, task, model, physical: int, uuid: str, round_id: str,
     write_json(path, metadata, accept_identical=True)
     pending = []
     for qid, query in data.queries.items():
-        if _checkpoint(directory, qid).exists():
-            _read(directory, qid, query)
+        if checkpoint_path(directory, qid).exists():
+            read_checkpoint(directory, qid, query)
         else:
             pending.append(qid)
     if pending and ((directory / "predictions.jsonl").exists() or metrics_path.exists()):
@@ -247,7 +155,7 @@ def run_job(root: Path, task, model, physical: int, uuid: str, round_id: str,
         retry = []
         try:
             adapter.load()
-            _verify_model(adapter, model, uuid)
+            verify_model(adapter, model, uuid)
             log.info("status=loaded model=%s device=%s gpu=%s dtype=%s batch_size=%s",
                      model, DEVICE, physical, adapter.dtype, adapter.batch_size)
             for qid in pending:
@@ -263,7 +171,7 @@ def run_job(root: Path, task, model, physical: int, uuid: str, round_id: str,
                     else:
                         guard = jina_attention.query_block_attention(adapter, jina_rows)
                     with guard:
-                        rows = _rank(adapter, query, data.corpus)
+                        rows = rank_query(adapter, query, data.corpus)
                     torch.cuda.synchronize(DEVICE)
                 except Exception as error:
                     oom = isinstance(error, torch.cuda.OutOfMemoryError)
@@ -275,7 +183,7 @@ def run_job(root: Path, task, model, physical: int, uuid: str, round_id: str,
                 if failed:
                     torch.cuda.empty_cache()
                     continue
-                write_json(_checkpoint(directory, qid), {
+                write_json(checkpoint_path(directory, qid), {
                     "qid": qid, "rows": rows, "seconds": perf_counter() - begin,
                     "gpu_index": physical,
                     "peak": torch.cuda.max_memory_allocated(DEVICE),
@@ -287,12 +195,12 @@ def run_job(root: Path, task, model, physical: int, uuid: str, round_id: str,
         finally:
             adapter.unload()
         pending = retry
-    missing = [qid for qid in initial if not _checkpoint(directory, qid).exists()]
+    missing = [qid for qid in initial if not checkpoint_path(directory, qid).exists()]
     if missing:
         log.error("status=incomplete run_id=%s failed_query_count=%s missing_qids=%s",
                   run_id, len(missing), ",".join(missing))
         return False
-    result = _finalize(data, task, metadata, directory, metrics_path)
+    result = finalize_results(data, task, metadata, directory, metrics_path)
     log.info("status=complete run_id=%s counts=%s aggregate=%s inference_seconds=%.3f "
              "mean_query_seconds=%.3f candidate_throughput=%.2f peak_allocated_mib=%.2f failed_queries=0",
              run_id, result["counts"], result["aggregate"], result["inference_seconds"],

@@ -252,3 +252,9 @@ def load_dataset(task: dict, root: Path, processed: Path | None = None) -> Datas
 
         return read_dev_small(root)
     raise ProtocolError(f"Unsupported dataset protocol: {task['format']}")
+
+
+# Public names for external dataset adapters. Keep legacy names for existing readers.
+read_rows = _rows
+build_corpus = _corpus
+validate_dataset = _check

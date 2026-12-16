@@ -10,3 +10,13 @@ __pycache__/
 models/
 data/
 outputs/
+
+# Labeling data and run artifacts are local, including ad-hoc exports.
+*.jsonl
+*.jsonl.gz
+*.xlsx
+*.parquet
+*.npz
+*.log
+*.csv
+*.tsv

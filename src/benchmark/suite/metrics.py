@@ -1,6 +1,8 @@
 """Score fixed-candidate tasks using their release-specific metric definitions."""
 from itertools import groupby
-from math import fsum, log2
+from math import fsum
+
+from ..common.ranking import dcg
 
 from .data import Dataset, FLAG_RELEASE
 
@@ -9,7 +11,7 @@ MAP_CUTOFF = 1000
 
 
 def _dcg(grades):
-    return fsum(grade / log2(index + 2) for index, grade in enumerate(grades) if grade > 0)
+    return dcg(grades, positive_only=True)
 
 
 def _average_precision(grades, relevant_total):

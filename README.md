@@ -1,4 +1,11 @@
-# Search Engine Reranker Benchmark
+# Search Engine · 重排评测与相关性标注
+
+| 任务 | 入口 |
+|---|---|
+| 大模型标注数据准备与任务规划 | [数据协议与运行示例](docs/labeling.md) · [src/labeling](src/labeling) |
+| 搜索重排与公开基准 | [评测模块](src/benchmark) · [模型适配器](src/rerankers) · [历史指标](benchmarks/results) |
+
+业务数据放在本机的 `data/labeling/<版本>/`，任务计划和运行产物放在 `outputs/labeling/<版本>/`。两者均不进入 Git。当前标注入口只生成任务清单。
 
 评测代码、固定模型配置和已验证的指标快照。历史实验使用 NVIDIA Tesla P100-SXM2-16GB。
 

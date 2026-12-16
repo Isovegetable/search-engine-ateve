@@ -3,6 +3,8 @@
 from dataclasses import dataclass
 from pathlib import Path
 
+from ..common.ranking import ranking_key
+
 YEARS = (2019, 2020)
 MAX_CANDIDATES = 1000
 PRIMARY_METRIC = "ndcg@10"
@@ -59,8 +61,3 @@ def input_files(root: Path, year: int) -> InputFiles:
         root / f"msmarco-passagetest{year}-top1000.tsv.gz",
         root / f"{year}qrels-pass.txt",
     )
-
-
-def ranking_key(score: float, original_rank: int) -> tuple[float, int]:
-    """Higher scores rank first. Preserve candidate order within score ties."""
-    return -score, original_rank

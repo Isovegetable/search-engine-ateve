@@ -1,6 +1,5 @@
 """Score complete candidate lists and publish complete model/year results."""
 
-from contextlib import contextmanager
 from dataclasses import asdict, dataclass
 import gc
 import json
@@ -10,6 +9,7 @@ from pathlib import Path
 
 import torch
 
+from ..common.device import ListwiseMemoryError, jina_v3_memory_guard
 from ..common.metrics import evaluate
 from ..common.result_writer import atomic_output, write_json
 from .data_loader import Candidate, Dataset
@@ -139,40 +139,6 @@ class ModelYear:
             "primary_metric": PRIMARY_METRIC,
             **metrics,
         }, accept_identical=True)
-
-
-class ListwiseMemoryError(RuntimeError):
-    """A Jina v3 eager attention block cannot fit on the selected device."""
-
-
-@contextmanager
-def jina_v3_memory_guard(adapter):
-    """Check actual official prompts at the Qwen3 backbone entry point."""
-    blocks_checked = 0
-
-    def check_block(module, args, kwargs):
-        nonlocal blocks_checked
-        tokens = kwargs["input_ids"]
-        batch, length = tokens.shape
-        blocks_checked += 1
-        item_bytes = torch.finfo(adapter.dtype).bits // 8
-        # Eager softmax holds its FP32 output alongside the original attention scores.
-        required = batch * module.config.num_attention_heads * length**2 * (item_bytes + 4)
-        free, _ = torch.cuda.mem_get_info(adapter.device)
-        reclaimable = torch.cuda.memory_reserved(adapter.device) - torch.cuda.memory_allocated(adapter.device)
-        available = free + reclaimable
-        if required > available:
-            raise ListwiseMemoryError(
-                f"Jina v3 eager listwise block {blocks_checked}, {length} tokens: "
-                f"attention requires at least {required} bytes, at most {available} bytes available"
-            )
-
-    backbone = adapter.model.model
-    handle = backbone.register_forward_pre_hook(check_block, with_kwargs=True)
-    try:
-        yield
-    finally:
-        handle.remove()
 
 
 def run_model(adapter, model: str, jobs: list[tuple[ModelYear, list[Qid]]],
